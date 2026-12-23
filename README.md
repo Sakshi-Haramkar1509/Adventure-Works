@@ -10,6 +10,7 @@ The project involves data cleaning, data transformation, table merging, data mod
 - Power Query
 - SQL
 - Power BI
+- Tableau
 
 ## Project Tasks
 - Appended two sales tables into a single Sales Table.
